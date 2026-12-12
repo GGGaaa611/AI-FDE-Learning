@@ -15,3 +15,9 @@
 - Updated README.md.
 - Viewed commit history.
 - Created my first learning notes file.
+  
+ ## Next Learning Goals
+
+- Learn how to edit files on GitHub.
+- Learn how to use Python.
+- Build my first AI application.
