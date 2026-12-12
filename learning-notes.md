@@ -21,3 +21,6 @@
 - Learn how to edit files on GitHub.
 - Learn how to use Python.
 - Build my first AI application.
+## GitHub Editing Practice
+
+- I learned how to edit files directly on GitHub.
