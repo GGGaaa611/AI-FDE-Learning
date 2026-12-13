@@ -83,3 +83,80 @@ Prompt requirements:
 - Understand AI tools and their capabilities.
 - Learn how to break down business tasks into smaller steps.
 - Prepare for practical AI-powered business workflows.
+
+
+## Lesson 2 — Part 2: Task Decomposition
+
+### 1. What Is Task Decomposition?
+
+Task Decomposition means breaking a complex task into smaller, manageable steps.
+
+It helps AI complete complex projects more accurately and makes workflows easier to test, improve, and automate.
+
+### 2. Three Key Elements of a Task
+
+- **Input:** What information is needed to complete the task?
+- **Output:** What result should the task produce?
+- **Verification:** How can we check whether the result is correct?
+
+### 3. Task Dependency
+
+Task Dependency means that some tasks must be completed before other tasks can begin.
+
+Example:
+
+1. Search for potential customers.
+2. Verify customer information.
+3. Send business development emails.
+
+The correct order is important because later tasks depend on the results of earlier tasks.
+
+### 4. Human-in-the-loop
+
+Human-in-the-loop means keeping human review and approval in important parts of an AI workflow.
+
+For overseas customer development:
+
+- AI searches for potential customers.
+- AI organizes company information.
+- AI assists with initial screening.
+- Humans review important information and business relevance.
+- Humans approve before official emails are sent.
+
+### 5. Practical Business Application
+
+Project goal: Find 20 potential industrial liquid filter bag importers in Saudi Arabia every week.
+
+Proposed workflow:
+
+1. Research the target market.
+2. Search for 20 potential customers.
+3. Organize company information.
+4. Verify company websites, business activities, and contact details.
+5. Classify customers and assign development priorities.
+6. Conduct human review.
+7. Save qualified customers to the customer list.
+
+### 6. Important Lessons
+
+- Break complex tasks into smaller steps.
+- Define the input and expected output of each task.
+- Verify AI-generated information before using it.
+- Respect task dependencies and execution order.
+- Keep human review at important decision points.
+- Automation should improve efficiency without removing necessary human control.
+
+### 7. My Learning Progress
+
+- Learned the basic principles of Task Decomposition.
+- Understood Input, Output, and Verification.
+- Understood Task Dependency.
+- Learned the Human-in-the-loop concept.
+- Designed a basic AI-powered overseas customer development workflow.
+- Completed five task decomposition practice questions correctly.
+
+### 8. Next Learning Goals
+
+- Learn how to design practical AI workflows.
+- Understand how AI tools work together.
+- Learn how to test and improve an AI workflow.
