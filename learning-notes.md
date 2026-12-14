@@ -160,3 +160,140 @@ Proposed workflow:
 - Learn how to design practical AI workflows.
 - Understand how AI tools work together.
 - Learn how to test and improve an AI workflow.
+
+## Lesson 2: AI Workflow Design, Testing and Debugging
+
+### 1. AI Workflow Design（AI工作流设计）
+
+An AI Workflow is a sequence of tasks that an AI system performs to achieve a goal.
+
+**Three Basic Elements:**
+
+- Trigger（触发条件）: Determines when the workflow starts.
+- Input（输入）: Information required before the workflow runs.
+- Output（输出）: The final result delivered by the workflow.
+
+### 2. Conditional Logic（条件逻辑）
+
+Conditional Logic allows a workflow to make decisions based on conditions.
+
+Important concepts:
+
+- Condition（条件）
+- Branch（分支）
+- If / Else（如果 / 否则）
+- Conditional Branch（条件分支）
+- Multi-branch（多分支）
+
+Example:
+
+- If customer information is valid, continue verification.
+- If information is incomplete, send it for human review.
+- If information is invalid, reject the customer.
+
+### 3. Human Review（人工审核）
+
+Human-in-the-loop means humans participate in important AI workflow decisions.
+
+- Approve（批准）: Allow the workflow to continue.
+- Reject（拒绝）: Stop the corresponding workflow.
+- Pending Review（待审核）: Wait for human review.
+- Approved（已批准）: Review passed.
+- Rejected（已拒绝）: Review rejected.
+
+Only approved customers can proceed to sales email generation.
+
+### 4. Error Handling（异常处理）
+
+Error Handling means identifying and managing errors during workflow execution.
+
+Important concepts:
+
+- Error（错误）
+- Retry（重试）
+- Fallback（备用方案）
+- Failed（失败）
+- Error Logging（错误日志记录）
+
+If AI email generation fails:
+
+1. Record the error.
+2. Mark the task as Failed.
+3. Retry when appropriate.
+4. Stop automatic retries after the configured limit.
+5. Send the task for human review if it still fails.
+
+### 5. Logging（日志记录）
+
+Logging records important events during workflow execution.
+
+Examples:
+
+- Execution Log（执行日志）
+- Error Log（错误日志）
+- Status Change（状态变化）
+
+Logs help developers understand what happened and locate problems.
+
+### 6. Workflow Testing（工作流测试）
+
+Important testing concepts:
+
+- Test Case（测试用例）
+- Expected Result（预期结果）
+- Actual Result（实际结果）
+- Pass（测试通过）
+- Fail（测试失败）
+
+A test passes when the actual result matches the expected result.
+
+### 7. Debugging（调试）
+
+Debugging means finding and fixing problems in a system.
+
+Important concepts:
+
+- Bug（程序缺陷）
+- Root Cause（根本原因）
+- Debugging（调试）
+
+Basic debugging process:
+
+1. Identify the problem（发现问题）.
+2. Locate the root cause（定位根本原因）.
+3. Fix the problem（修复问题）.
+4. Test again（重新测试）.
+
+### 8. Data Integrity（数据完整性）
+
+Data Integrity means keeping data accurate, consistent and reliable.
+
+A workflow must not:
+
+- Invent customer information.
+- Mark failed tasks as completed.
+- Hide rejected or failed records.
+- Report unsuccessful tasks as successful.
+
+### 9. Practical Project: AI Customer Development Workflow
+
+Business scenario: Finding potential industrial liquid filter bag customers in Saudi Arabia.
+
+Workflow steps:
+
+1. Trigger: User clicks Start（用户点击开始）.
+2. Input: Product, target country, customer type, search quantity and requirements.
+3. Search potential customers（搜索潜在客户）.
+4. Organize customer data（整理客户资料）.
+5. Verify customer information（验证客户信息）.
+6. Human review（人工审核）.
+7. If Approved, generate sales emails（批准后生成开发信）.
+8. If Rejected, mark as Rejected（拒绝后标记已拒绝）.
+9. Handle errors and retry when appropriate（处理错误并在适当时重试）.
+10. Generate the final customer development report（生成最终客户开发报告）.
+
+### 10. Learning Summary
+
+I learned how to design an AI workflow, define its inputs and outputs, create conditional branches, include human review, handle errors, test workflow behavior and debug problems.
+
+My next goal is to build a practical AI customer development workflow.
